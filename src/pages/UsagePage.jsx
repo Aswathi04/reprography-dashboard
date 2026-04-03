@@ -14,8 +14,8 @@ function ProgressBar({ value, max, label, sublabel, colorClass }) {
     (pct >= 90
       ? 'from-red-500 to-red-400'
       : pct >= 60
-      ? 'from-amber-500 to-amber-400'
-      : 'from-emerald-500 to-emerald-400')
+        ? 'from-amber-500 to-amber-400'
+        : 'from-emerald-500 to-emerald-400')
 
   const trackColor =
     pct >= 90 ? 'bg-red-500/10' : pct >= 60 ? 'bg-amber-500/10' : 'bg-emerald-500/10'
